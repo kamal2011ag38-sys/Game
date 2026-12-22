@@ -15,7 +15,7 @@ include $(DEVKITXENON)/rules
 # SOURCES is a list of directories containing source code
 # INCLUDES is a list of directories containing extra header files
 #---------------------------------------------------------------------------------
-TARGET		:=	lastnight
+TARGET		:=	wishah
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=
